@@ -1,8 +1,5 @@
----
 title: 'PyPop User Guide: User Guide for Python for Population Genomics'
-...
 
-]\>
 Preface
 =======
 
